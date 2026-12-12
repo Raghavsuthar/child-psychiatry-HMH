@@ -1,0 +1,342 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conditions — [Department Name], Child Psychiatry</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6282d4e9d0acb456===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#FFF9F0',
+        'on-surface': '#17324D',
+        'on-surface-muted': '#3E4947',
+        'surface-card': '#FFFFFF',
+        'surface-warm': '#F6F0E7',
+        'surface-teal': '#E8F3F0',
+        'surface-amber': '#FFEEDC',
+        'surface-navy': '#E9F1FF',
+        'surface-coral': '#FFEDE8',
+        'primary': '#0F766E',
+        'on-primary': '#FFFFFF',
+        'primary-soft': '#00504A',
+        'deep-navy': '#17324D',
+        'on-deep-navy': '#FFFFFF',
+        'accent': '#F4A300',
+        'on-accent': '#291800',
+        'alert': '#B83A0E',
+        'on-alert': '#FFFFFF',
+        'outline': '#CBC6BD',
+        'outline-teal': '#80D5CB',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'md': '12px',
+        'card': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '40px',
+        'section-lg': '64px',
+        'page-margin': '20px',
+        'tap-min': '48px',
+      },
+      fontFamily: {
+        'display': ['"Nunito"', 'sans-serif'],
+        'headline': ['"Nunito"', 'sans-serif'],
+        'title': ['"Nunito"', 'sans-serif'],
+        'body': ['"Nunito"', 'sans-serif'],
+        'label': ['"Nunito"', 'sans-serif'],
+        'devanagari': ['"Noto Sans Devanagari"', 'sans-serif'],
+        'gujarati': ['"Noto Sans Gujarati"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '800' }],
+        'headline-md': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['20px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['18px', { lineHeight: '29px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'devanagari-md': ['18px', { lineHeight: '29px', letterSpacing: '0px', fontWeight: '500' }],
+        'gujarati-md': ['18px', { lineHeight: '29px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-flip': '300ms',
+        'panel-reveal': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-flip': '0ms',
+        'panel-reveal': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-flip': 'cubic-bezier(0.2, 0, 0, 1)',
+        'panel-reveal': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&amp;family=Noto+Sans+Devanagari:wght@400;600;700&amp;family=Noto+Sans+Gujarati:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen flex flex-col">
+
+  <!-- Sticky Top Bar -->
+  <header class="sticky top-0 z-40 bg-surface border-b border-outline">
+    <div class="max-w-6xl mx-auto px-page-margin py-gutter-sm flex items-center justify-between gap-gutter-sm">
+      <a href="../home-mobile/Home.html" class="flex items-center gap-gutter-sm min-h-tap-min focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-deep-navy rounded-md">
+        <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-teal text-primary shrink-0" aria-hidden="true">
+          <span class="material-symbols-outlined">spa</span>
+        </span>
+        <span class="font-headline text-label-lg text-on-surface leading-tight" data-design-text-token="label-lg">[Department Name], Child Psychiatry</span>
+      </a>
+      <button id="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="Open navigation menu" class="inline-flex items-center justify-center min-w-tap-min min-h-tap-min rounded-full bg-surface-warm text-on-surface hover:bg-surface-teal focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-deep-navy">
+        <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+      </button>
+    </div>
+    <nav id="mobile-nav-drawer" aria-label="Main navigation" hidden class="bg-surface-card border-t border-outline px-page-margin py-gutter-md flex flex-col gap-gutter-xs">
+      <a href="../home-mobile/Home.html" class="min-h-tap-min px-gutter-md py-gutter-sm rounded-full text-on-surface hover:bg-surface-teal font-label text-label-lg flex items-center" data-design-text-token="label-lg">Home</a>
+      <a href="../know-the-signs-mobile/KnowTheSigns.html" class="min-h-tap-min px-gutter-md py-gutter-sm rounded-full text-on-surface hover:bg-surface-teal font-label text-label-lg flex items-center" data-design-text-token="label-lg">Know the Signs</a>
+      <a href="../conditions-mobile/Conditions.html" class="min-h-tap-min px-gutter-md py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-lg flex items-center" data-design-text-token="label-lg">Conditions</a>
+      <a href="../myths-facts-mobile/MythsAndFacts.html" class="min-h-tap-min px-gutter-md py-gutter-sm rounded-full text-on-surface hover:bg-surface-teal font-label text-label-lg flex items-center" data-design-text-token="label-lg">Myths &amp; Facts</a>
+      <a href="../for-parents-mobile/ForParents.html" class="min-h-tap-min px-gutter-md py-gutter-sm rounded-full text-on-surface hover:bg-surface-teal font-label text-label-lg flex items-center" data-design-text-token="label-lg">For Parents</a>
+      <a href="../for-teachers-mobile/ForTeachers.html" class="min-h-tap-min px-gutter-md py-gutter-sm rounded-full text-on-surface hover:bg-surface-teal font-label text-label-lg flex items-center" data-design-text-token="label-lg">For Teachers</a>
+      <a href="../check-in-tool-mobile/CheckInTool.html" class="min-h-tap-min px-gutter-md py-gutter-sm rounded-full text-on-surface hover:bg-surface-teal font-label text-label-lg flex items-center" data-design-text-token="label-lg">Check-in Tool</a>
+      <a href="../find-help-mobile/FindHelp.html" class="min-h-tap-min px-gutter-md py-gutter-sm rounded-full text-on-surface hover:bg-surface-teal font-label text-label-lg flex items-center" data-design-text-token="label-lg">Find Help</a>
+    </nav>
+    <div class="bg-surface-coral border-t border-outline px-page-margin py-gutter-sm">
+      <div class="max-w-6xl mx-auto flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-md text-alert" data-design-text-token="label-md">Need help now? Free &amp; confidential:</span>
+        <div class="flex flex-wrap gap-gutter-xs">
+          <a href="tel:14416" class="inline-flex items-center gap-gutter-xs min-h-tap-min px-gutter-md py-gutter-xs rounded-full bg-alert text-on-alert font-label text-label-md"><span class="material-symbols-outlined" aria-hidden="true">call</span><span data-design-text-token="label-md">Tele-MANAS 14416 (24x7)</span></a>
+          <a href="tel:1098" class="inline-flex items-center gap-gutter-xs min-h-tap-min px-gutter-md py-gutter-xs rounded-full bg-surface-card text-on-surface border border-alert font-label text-label-md"><span class="material-symbols-outlined text-alert" aria-hidden="true">call</span><span data-design-text-token="label-md">Childline 1098</span></a>
+          <a href="tel:112" class="inline-flex items-center gap-gutter-xs min-h-tap-min px-gutter-md py-gutter-xs rounded-full bg-surface-card text-on-surface border border-alert font-label text-label-md"><span class="material-symbols-outlined text-alert" aria-hidden="true">emergency</span><span data-design-text-token="label-md">Emergency 112</span></a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 flex flex-col gap-section-sm px-page-margin py-gutter-lg">
+    <section class="flex flex-col gap-gutter-xs">
+      <h1 class="font-display text-display-lg-mobile text-on-surface" data-design-text-token="display-lg-mobile">Conditions</h1>
+      <p class="text-body-md text-on-surface-muted" data-design-text-token="body-md">
+        Tap any card to read a simple, blame-free guide on what it is, what causes it, and how you can help at home.
+      </p>
+    </section>
+
+    <!-- Condition Cards Grid -->
+    <section id="conditions-grid" class="grid grid-cols-1 gap-gutter-md">
+      <button type="button" data-condition="autism" class="condition-btn text-left bg-surface-teal rounded-card p-gutter-lg flex items-center justify-between gap-gutter-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-deep-navy">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Autism (Autism Spectrum)</h2>
+          <p class="text-body-md text-on-surface" data-design-text-token="body-md">Differences in social connection, speech, and sensory comfort.</p>
+        </div>
+        <span class="material-symbols-outlined text-primary shrink-0" aria-hidden="true">arrow_forward</span>
+      </button>
+
+      <button type="button" data-condition="adhd" class="condition-btn text-left bg-surface-amber rounded-card p-gutter-lg flex items-center justify-between gap-gutter-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-deep-navy">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">ADHD (Attention &amp; Activity)</h2>
+          <p class="text-body-md text-on-surface" data-design-text-token="body-md">Trouble sitting still, focusing, or pausing before acting.</p>
+        </div>
+        <span class="material-symbols-outlined text-on-surface shrink-0" aria-hidden="true">arrow_forward</span>
+      </button>
+
+      <button type="button" data-condition="learning" class="condition-btn text-left bg-surface-navy rounded-card p-gutter-lg flex items-center justify-between gap-gutter-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-deep-navy">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Learning Difficulties</h2>
+          <p class="text-body-md text-on-surface" data-design-text-token="body-md">Bright children who struggle with reading, writing, or maths.</p>
+        </div>
+        <span class="material-symbols-outlined text-primary shrink-0" aria-hidden="true">arrow_forward</span>
+      </button>
+
+      <button type="button" data-condition="anxiety" class="condition-btn text-left bg-surface-card rounded-card p-gutter-lg border border-outline flex items-center justify-between gap-gutter-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-deep-navy">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Anxiety</h2>
+          <p class="text-body-md text-on-surface-muted" data-design-text-token="body-md">Strong worries that get in the way of school, sleep, or play.</p>
+        </div>
+        <span class="material-symbols-outlined text-primary shrink-0" aria-hidden="true">arrow_forward</span>
+      </button>
+
+      <button type="button" data-condition="depression" class="condition-btn text-left bg-surface-card rounded-card p-gutter-lg border border-outline flex items-center justify-between gap-gutter-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-deep-navy">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Depression</h2>
+          <p class="text-body-md text-on-surface-muted" data-design-text-token="body-md">Lasting sadness, tiredness, or loss of interest in favourite things.</p>
+        </div>
+        <span class="material-symbols-outlined text-primary shrink-0" aria-hidden="true">arrow_forward</span>
+      </button>
+
+      <button type="button" data-condition="behaviour" class="condition-btn text-left bg-surface-card rounded-card p-gutter-lg border border-outline flex items-center justify-between gap-gutter-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-deep-navy">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Behaviour Problems</h2>
+          <p class="text-body-md text-on-surface-muted" data-design-text-token="body-md">Frequent anger, arguing, or difficulty following rules.</p>
+        </div>
+        <span class="material-symbols-outlined text-primary shrink-0" aria-hidden="true">arrow_forward</span>
+      </button>
+    </section>
+
+    <!-- Condition Detail Panel (All 6 required sections) -->
+    <section id="condition-detail" class="bg-surface-card rounded-card p-gutter-lg border border-outline flex flex-col gap-gutter-lg">
+      <div class="flex items-center justify-between gap-gutter-sm border-b border-outline pb-gutter-md">
+        <h2 id="detail-title" class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Autism (Autism Spectrum)</h2>
+        <span class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-surface-teal text-primary font-label text-label-md" data-design-text-token="label-md">Guide</span>
+      </div>
+
+      <div class="flex flex-col gap-gutter-xs">
+        <h3 class="font-title text-title-lg text-primary" data-design-text-token="title-lg">What it is</h3>
+        <p id="detail-what" class="text-body-md text-on-surface" data-design-text-token="body-md">Autism is a natural difference in how a child&#39;s brain develops. It shapes how they talk, play, connect with people, and feel sounds or lights.</p>
+      </div>
+
+      <div class="flex flex-col gap-gutter-xs">
+        <h3 class="font-title text-title-lg text-primary" data-design-text-token="title-lg">Common signs</h3>
+        <p id="detail-signs" class="text-body-md text-on-surface" data-design-text-token="body-md">Not turning to their name, avoiding eye contact, delayed speech, repeating phrases, or getting upset by loud noises or sudden routine changes.</p>
+      </div>
+
+      <div class="flex flex-col gap-gutter-xs">
+        <h3 class="font-title text-title-lg text-primary" data-design-text-token="title-lg">What causes it (and what does not)</h3>
+        <p id="detail-causes" class="text-body-md text-on-surface" data-design-text-token="body-md">It comes from natural brain and genetic differences before birth. Parenting style, mobile phones, or childhood vaccines do NOT cause autism.</p>
+      </div>
+
+      <div class="flex flex-col gap-gutter-xs">
+        <h3 class="font-title text-title-lg text-primary" data-design-text-token="title-lg">How it is assessed</h3>
+        <p id="detail-assessed" class="text-body-md text-on-surface" data-design-text-token="body-md">There are no blood tests or scans. Our doctors watch how your child plays and interacts, and listen closely to your observations at home.</p>
+      </div>
+
+      <div class="flex flex-col gap-gutter-xs">
+        <h3 class="font-title text-title-lg text-primary" data-design-text-token="title-lg">Treatment and support</h3>
+        <p id="detail-treatment" class="text-body-md text-on-surface" data-design-text-token="body-md">Speech therapy, occupational therapy (help with daily skills and senses), and parent-led play training help children communicate and thrive.</p>
+      </div>
+
+      <div class="bg-surface-teal rounded-card p-gutter-md flex flex-col gap-gutter-xs">
+        <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">How you can help at home</h3>
+        <p id="detail-home" class="text-body-md text-on-surface" data-design-text-token="body-md">Follow your child&#39;s interests during play, use short clear sentences, keep daily routines steady, and celebrate every small step.</p>
+      </div>
+    </section>
+
+    <!-- Hopeful Next Step -->
+    <section class="bg-surface-amber rounded-card p-gutter-lg flex flex-col gap-gutter-md text-center">
+      <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Every child can learn and grow with the right support.</h2>
+      <a href="../find-help-mobile/FindHelp.html" class="inline-flex items-center justify-center gap-gutter-sm min-h-tap-min px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-lg">
+        <span data-design-text-token="label-lg">Visit the Child OPD</span>
+        <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+      </a>
+    </section>
+  </main>
+
+  <footer class="bg-deep-navy text-on-deep-navy px-page-margin py-section-sm">
+    <div class="max-w-6xl mx-auto flex flex-col gap-gutter-md">
+      <p class="font-title text-title-lg" data-design-text-token="title-lg">[Department Name], Child Psychiatry</p>
+      <p class="text-body-md" data-design-text-token="body-md">[Hospital Address Placeholder] • [OPD Timings Placeholder] • [Phone Placeholder]</p>
+      <p class="text-body-md" data-design-text-token="body-md">This site is for awareness and does not replace assessment by a doctor.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const toggle = document.getElementById('menu-toggle');
+      const drawer = document.getElementById('mobile-nav-drawer');
+      if (toggle && drawer) {
+        toggle.addEventListener('click', function () {
+          const isOpen = !drawer.hasAttribute('hidden');
+          if (isOpen) { drawer.setAttribute('hidden', ''); toggle.setAttribute('aria-expanded', 'false'); }
+          else { drawer.removeAttribute('hidden'); toggle.setAttribute('aria-expanded', 'true'); }
+        });
+      }
+      const data = {
+        autism: {
+          title: "Autism (Autism Spectrum)",
+          what: "Autism is a natural difference in how a child's brain develops. It shapes how they talk, play, connect with people, and feel sounds or lights.",
+          signs: "Not turning to their name, avoiding eye contact, delayed speech, repeating phrases, or getting upset by loud noises or sudden routine changes.",
+          causes: "It comes from natural brain and genetic differences before birth. Parenting style, mobile phones, or childhood vaccines do NOT cause autism.",
+          assessed: "There are no blood tests or scans. Our doctors watch how your child plays and interacts, and listen closely to your observations at home.",
+          treatment: "Speech therapy, occupational therapy (help with daily skills and senses), and parent-led play training help children communicate and thrive.",
+          home: "Follow your child's interests during play, use short clear sentences, keep daily routines steady, and celebrate every small step."
+        },
+        adhd: {
+          title: "ADHD (Attention-Deficit / Hyperactivity)",
+          what: "ADHD means a child's brain has a harder time filtering distractions, sitting still, or pausing before acting.",
+          signs: "Losing things often, leaving seat in class, interrupting, struggling to finish homework, or seeming always 'on the go'.",
+          causes: "Brain chemistry and family genetics. It is NOT caused by laziness, eating too much sugar, or bad discipline.",
+          assessed: "Doctors talk with parents and teachers, use simple checklists, and observe the child across home and school.",
+          treatment: "Parent coaching, classroom seating/break strategies, behaviour therapy, and sometimes safe doctor-guided medicine.",
+          home: "Break homework into 10-minute chunks, use visual checklists, praise effort immediately, and build daily outdoor play."
+        },
+        learning: {
+          title: "Learning Difficulties (Dyslexia & more)",
+          what: "A bright child's brain processes letters, sounds, or numbers differently, making reading, writing, or maths much harder.",
+          signs: "Mixing up letters, slow reading, messy spelling, or avoiding schoolwork despite being clever in everyday talk.",
+          causes: "Natural differences in how the brain reads symbols. It is NOT low intelligence or lack of effort.",
+          assessed: "A child psychologist gives friendly reading, writing, and puzzle activities—never a scary exam.",
+          treatment: "Specialised remedial teaching (step-by-step reading/maths coaching) and school exam accommodations (like extra time).",
+          home: "Read aloud together for fun, avoid comparing marks with siblings, and focus on your child's creative or practical strengths."
+        },
+        anxiety: {
+          title: "Anxiety (Strong, Lasting Worries)",
+          what: "Every child worries sometimes. Anxiety is when worry feels too big and stops a child from enjoying school, friends, or sleep.",
+          signs: "Frequent tummy aches or headaches, clinging to parents, crying before school, or asking 'what if?' again and again.",
+          causes: "A mix of sensitive temperament, stressful events, or school pressure. It is never a sign of weakness.",
+          assessed: "Calm conversations with the child and parents to understand what triggers the worry.",
+          treatment: "Talking therapy (learning calm breathing and brave small steps) and parent guidance. Most children recover very well.",
+          home: "Listen without dismissing their fear, practice slow belly breathing together, and encourage small, gentle steps."
+        },
+        depression: {
+          title: "Depression (Lasting Low Mood)",
+          what: "More than a bad day—depression is a lasting heaviness that makes a child or teen feel tired, empty, or irritable for weeks.",
+          signs: "Pulling away from friends, sleeping too much or too little, dropping grades, or feeling worthless.",
+          causes: "A mix of brain chemistry, ongoing stress, bullying, or family loss. It is a real health condition, not drama.",
+          assessed: "Private, supportive talks with a child psychiatrist or psychologist.",
+          treatment: "Counseling (talking therapy), family support, healthy sleep/routine habits, and doctor-monitored care when needed.",
+          home: "Keep talking gently without lecturing, eat meals together, and let them know you love them unconditionally."
+        },
+        behaviour: {
+          title: "Behaviour Problems",
+          what: "When anger, arguing, or breaking rules happens almost daily and causes stress at home or school.",
+          signs: "Explosive tantrums, hitting, refusing adult requests, or blaming others.",
+          causes: "Often a child's way of showing hidden frustration, learning stress, or unclear boundaries—not 'bad character'.",
+          assessed: "Understanding when and why outbursts happen, and checking for underlying ADHD, learning stress, or worries.",
+          treatment: "Parent-management training (calm, consistent ways to set limits) and helping the child name their feelings.",
+          home: "Stay calm during storms, praise good behaviour right away, and keep clear, predictable household rules."
+        }
+      };
+      document.querySelectorAll('.condition-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const item = data[btn.getAttribute('data-condition')];
+          if (!item) return;
+          document.getElementById('detail-title').textContent = item.title;
+          document.getElementById('detail-what').textContent = item.what;
+          document.getElementById('detail-signs').textContent = item.signs;
+          document.getElementById('detail-causes').textContent = item.causes;
+          document.getElementById('detail-assessed').textContent = item.assessed;
+          document.getElementById('detail-treatment').textContent = item.treatment;
+          document.getElementById('detail-home').textContent = item.home;
+          document.getElementById('condition-detail').scrollIntoView({ behavior: 'smooth' });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

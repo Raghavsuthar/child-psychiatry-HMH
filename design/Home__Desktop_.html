@@ -1,0 +1,329 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home (Desktop) — [Department Name], Child Psychiatry</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6282d4e9d0acb456===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#FFF9F0',
+        'on-surface': '#17324D',
+        'on-surface-muted': '#3E4947',
+        'surface-card': '#FFFFFF',
+        'surface-warm': '#F6F0E7',
+        'surface-teal': '#E8F3F0',
+        'surface-amber': '#FFEEDC',
+        'surface-navy': '#E9F1FF',
+        'surface-coral': '#FFEDE8',
+        'primary': '#0F766E',
+        'on-primary': '#FFFFFF',
+        'primary-soft': '#00504A',
+        'deep-navy': '#17324D',
+        'on-deep-navy': '#FFFFFF',
+        'accent': '#F4A300',
+        'on-accent': '#291800',
+        'alert': '#B83A0E',
+        'on-alert': '#FFFFFF',
+        'outline': '#CBC6BD',
+        'outline-teal': '#80D5CB',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'md': '12px',
+        'card': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '40px',
+        'section-lg': '64px',
+        'page-margin': '20px',
+        'tap-min': '48px',
+      },
+      fontFamily: {
+        'display': ['"Nunito"', 'sans-serif'],
+        'headline': ['"Nunito"', 'sans-serif'],
+        'title': ['"Nunito"', 'sans-serif'],
+        'body': ['"Nunito"', 'sans-serif'],
+        'label': ['"Nunito"', 'sans-serif'],
+        'devanagari': ['"Noto Sans Devanagari"', 'sans-serif'],
+        'gujarati': ['"Noto Sans Gujarati"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '800' }],
+        'headline-md': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['20px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['18px', { lineHeight: '29px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'devanagari-md': ['18px', { lineHeight: '29px', letterSpacing: '0px', fontWeight: '500' }],
+        'gujarati-md': ['18px', { lineHeight: '29px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-flip': '300ms',
+        'panel-reveal': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-flip': '0ms',
+        'panel-reveal': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-flip': 'cubic-bezier(0.2, 0, 0, 1)',
+        'panel-reveal': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&amp;family=Noto+Sans+Devanagari:wght@400;600;700&amp;family=Noto+Sans+Gujarati:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen flex flex-col">
+
+  <!-- Sticky Top Bar -->
+  <header class="sticky top-0 z-40 bg-surface border-b border-outline">
+    <div class="max-w-6xl mx-auto px-gutter-xl py-gutter-sm flex items-center justify-between gap-gutter-md">
+      <a href="../home-desktop/HomeDesktop.html" class="flex items-center gap-gutter-sm min-h-tap-min shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-deep-navy rounded-md">
+        <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-teal text-primary shrink-0" aria-hidden="true">
+          <span class="material-symbols-outlined">spa</span>
+        </span>
+        <span class="font-headline text-label-md text-on-surface" data-design-text-token="label-md">[Department Name], Child Psychiatry</span>
+      </a>
+
+      <nav aria-label="Main navigation" class="flex items-center gap-gutter-xs flex-wrap">
+        <a href="../home-desktop/HomeDesktop.html" class="min-h-tap-min px-gutter-md rounded-full bg-primary text-on-primary font-label text-label-md inline-flex items-center" data-design-text-token="label-md">Home</a>
+        <a href="../know-the-signs-desktop/KnowTheSignsDesktop.html" class="min-h-tap-min px-gutter-sm rounded-full text-on-surface hover:bg-surface-teal font-label text-label-md inline-flex items-center" data-design-text-token="label-md">Know the Signs</a>
+        <a href="../conditions-desktop/ConditionsDesktop.html" class="min-h-tap-min px-gutter-sm rounded-full text-on-surface hover:bg-surface-teal font-label text-label-md inline-flex items-center" data-design-text-token="label-md">Conditions</a>
+        <a href="../myths-facts-mobile/MythsAndFacts.html" class="min-h-tap-min px-gutter-sm rounded-full text-on-surface hover:bg-surface-teal font-label text-label-md inline-flex items-center" data-design-text-token="label-md">Myths &amp; Facts</a>
+        <a href="../for-parents-mobile/ForParents.html" class="min-h-tap-min px-gutter-sm rounded-full text-on-surface hover:bg-surface-teal font-label text-label-md inline-flex items-center" data-design-text-token="label-md">For Parents</a>
+        <a href="../for-teachers-mobile/ForTeachers.html" class="min-h-tap-min px-gutter-sm rounded-full text-on-surface hover:bg-surface-teal font-label text-label-md inline-flex items-center" data-design-text-token="label-md">For Teachers</a>
+        <a href="../check-in-tool-mobile/CheckInTool.html" class="min-h-tap-min px-gutter-sm rounded-full text-on-surface hover:bg-surface-teal font-label text-label-md inline-flex items-center" data-design-text-token="label-md">Check-in Tool</a>
+        <a href="../find-help-desktop/FindHelpDesktop.html" class="min-h-tap-min px-gutter-sm rounded-full text-on-surface hover:bg-surface-teal font-label text-label-md inline-flex items-center" data-design-text-token="label-md">Find Help</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-xs shrink-0" role="group" aria-label="Language switcher">
+        <button type="button" data-lang="en" class="lang-btn min-h-tap-min px-gutter-sm rounded-full bg-deep-navy text-on-deep-navy font-label text-label-md" data-design-text-token="label-md">EN</button>
+        <button type="button" data-lang="hi" class="lang-btn min-h-tap-min px-gutter-sm rounded-full bg-surface-warm text-on-surface font-devanagari text-devanagari-md" data-design-text-token="devanagari-md">हिं</button>
+        <button type="button" data-lang="gu" class="lang-btn min-h-tap-min px-gutter-sm rounded-full bg-surface-warm text-on-surface font-gujarati text-gujarati-md" data-design-text-token="gujarati-md">ગુ</button>
+      </div>
+    </div>
+
+    <!-- Persistent Need Help Now Strip -->
+    <div class="bg-surface-coral border-t border-outline px-gutter-xl py-gutter-xs">
+      <div class="max-w-6xl mx-auto flex items-center justify-between gap-gutter-md">
+        <span class="font-label text-label-md text-alert" data-design-text-token="label-md">Need help now? Free &amp; confidential 24x7 support:</span>
+        <div class="flex items-center gap-gutter-sm">
+          <a href="tel:14416" class="inline-flex items-center gap-gutter-xs min-h-tap-min px-gutter-md rounded-full bg-alert text-on-alert font-label text-label-md"><span class="material-symbols-outlined" aria-hidden="true">call</span><span data-design-text-token="label-md">Tele-MANAS 14416 (24x7)</span></a>
+          <a href="tel:1098" class="inline-flex items-center gap-gutter-xs min-h-tap-min px-gutter-md rounded-full bg-surface-card text-on-surface border border-alert font-label text-label-md"><span class="material-symbols-outlined text-alert" aria-hidden="true">call</span><span data-design-text-token="label-md">Childline 1098</span></a>
+          <a href="tel:112" class="inline-flex items-center gap-gutter-xs min-h-tap-min px-gutter-md rounded-full bg-surface-card text-on-surface border border-alert font-label text-label-md"><span class="material-symbols-outlined text-alert" aria-hidden="true">emergency</span><span data-design-text-token="label-md">Emergency 112</span></a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 flex flex-col gap-section-lg pb-section-lg">
+
+    <!-- Hero -->
+    <section class="max-w-6xl mx-auto w-full px-gutter-xl pt-gutter-xl">
+      <div class="bg-surface-teal rounded-card p-gutter-xl grid grid-cols-12 gap-gutter-xl items-center">
+        <div class="col-span-7 flex flex-col gap-gutter-lg">
+          <h1 id="hero-title" class="font-display text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">
+            Every child&#39;s mind matters
+          </h1>
+          <p id="hero-sub" class="text-body-lg text-on-surface text-pretty max-w-prose" data-design-text-token="body-lg">
+            Just like a child&#39;s body grows, their feelings, learning, and behaviour grow too. Getting gentle help early makes everyday life happier for your child and your whole family.
+          </p>
+          <div class="flex items-center gap-gutter-md">
+            <a href="../know-the-signs-desktop/KnowTheSignsDesktop.html" class="inline-flex items-center justify-center gap-gutter-sm min-h-tap-min px-gutter-xl py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-lg hover:bg-primary-soft">
+              <span data-design-text-token="label-lg">Know the Signs</span>
+              <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+            </a>
+            <a href="../find-help-desktop/FindHelpDesktop.html" class="inline-flex items-center justify-center gap-gutter-sm min-h-tap-min px-gutter-xl py-gutter-sm rounded-full bg-surface-card text-on-surface border-2 border-primary font-label text-label-lg hover:bg-surface-warm">
+              <span data-design-text-token="label-lg">Find Help</span>
+            </a>
+          </div>
+        </div>
+        <div class="col-span-5 rounded-card overflow-hidden bg-surface-card">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCcuY8XTibj1UjQvuaBnh0_JC3pHiJIZXd9MHU_vmwEVJzlZJ9hfkxxT6bVnOU6eQV5Q7OrBg5yuuYPqIjytT_R6UK5EmaA0bCvi21YRj5uFoLnJW7bEHf3ooeiaBX3TQxcyUvvyDNLFEEhuZMydn0zRXuZ3-YvCafQ5yMawmDevcHn7RPMcccaZj6fYyxaY98af1rS1OyTJyp2kmEdkXcn2qL2uQCiLnYOt6HWDf7_HFCwvHiPT7T1Xo2zxQ" alt="Smiling Indian parents and grandmother reading a storybook with a young child" class="w-full h-80 object-cover" data-stitch-original-src="29bab27e645215a3===../../images/hero_family_warmth.jpg">
+        </div>
+      </div>
+    </section>
+
+    <!-- Age Groups -->
+    <section class="max-w-6xl mx-auto w-full px-gutter-xl flex flex-col gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs">
+        <h2 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Is it a phase or something more?</h2>
+        <p class="text-body-md text-on-surface-muted" data-design-text-token="body-md">Pick your child&#39;s age to see what is typical and when a little extra support helps.</p>
+      </div>
+      <div class="grid grid-cols-4 gap-gutter-md items-stretch">
+        <a href="../know-the-signs-desktop/KnowTheSignsDesktop.html" class="h-full bg-surface-card rounded-card p-gutter-lg border border-outline flex flex-col justify-between gap-gutter-md hover:-translate-y-0.5 transition-transform duration-state-change">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-primary" data-design-text-token="label-md">0–3 years</span>
+            <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Toddlers</h3>
+            <p class="text-body-md text-on-surface-muted" data-design-text-token="body-md">Responding to name, pointing, and first words.</p>
+          </div>
+          <span class="material-symbols-outlined text-primary" aria-hidden="true">arrow_forward</span>
+        </a>
+        <a href="../know-the-signs-desktop/KnowTheSignsDesktop.html" class="h-full bg-surface-amber rounded-card p-gutter-lg flex flex-col justify-between gap-gutter-md hover:-translate-y-0.5 transition-transform duration-state-change">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-on-accent" data-design-text-token="label-md">3–6 years</span>
+            <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Preschool</h3>
+            <p class="text-body-md text-on-surface" data-design-text-token="body-md">Playing with peers, speech clarity, and tantrums.</p>
+          </div>
+          <span class="material-symbols-outlined text-on-surface" aria-hidden="true">arrow_forward</span>
+        </a>
+        <a href="../know-the-signs-desktop/KnowTheSignsDesktop.html" class="h-full bg-surface-navy rounded-card p-gutter-lg flex flex-col justify-between gap-gutter-md hover:-translate-y-0.5 transition-transform duration-state-change">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-primary" data-design-text-token="label-md">6–12 years</span>
+            <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">School Age</h3>
+            <p class="text-body-md text-on-surface" data-design-text-token="body-md">Reading, sitting still, friendships, and school worries.</p>
+          </div>
+          <span class="material-symbols-outlined text-primary" aria-hidden="true">arrow_forward</span>
+        </a>
+        <a href="../know-the-signs-desktop/KnowTheSignsDesktop.html" class="h-full bg-surface-teal rounded-card p-gutter-lg flex flex-col justify-between gap-gutter-md hover:-translate-y-0.5 transition-transform duration-state-change">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-primary" data-design-text-token="label-md">12–18 years</span>
+            <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Teens</h3>
+            <p class="text-body-md text-on-surface" data-design-text-token="body-md">Exam stress, sleep changes, and lasting low mood.</p>
+          </div>
+          <span class="material-symbols-outlined text-primary" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Conditions Row -->
+    <section class="bg-surface-warm py-section-sm">
+      <div class="max-w-6xl mx-auto px-gutter-xl flex flex-col gap-gutter-lg">
+        <h2 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Common concerns we help with</h2>
+        <div class="grid grid-cols-3 gap-gutter-md items-stretch">
+          <a href="../conditions-desktop/ConditionsDesktop.html" class="h-full bg-surface-card rounded-card p-gutter-lg border border-outline flex items-center justify-between gap-gutter-sm">
+            <span class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Autism</span>
+            <span class="material-symbols-outlined text-primary" aria-hidden="true">chevron_right</span>
+          </a>
+          <a href="../conditions-desktop/ConditionsDesktop.html" class="h-full bg-surface-card rounded-card p-gutter-lg border border-outline flex items-center justify-between gap-gutter-sm">
+            <span class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">ADHD</span>
+            <span class="material-symbols-outlined text-primary" aria-hidden="true">chevron_right</span>
+          </a>
+          <a href="../conditions-desktop/ConditionsDesktop.html" class="h-full bg-surface-card rounded-card p-gutter-lg border border-outline flex items-center justify-between gap-gutter-sm">
+            <span class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Learning difficulties</span>
+            <span class="material-symbols-outlined text-primary" aria-hidden="true">chevron_right</span>
+          </a>
+          <a href="../conditions-desktop/ConditionsDesktop.html" class="h-full bg-surface-card rounded-card p-gutter-lg border border-outline flex items-center justify-between gap-gutter-sm">
+            <span class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Anxiety</span>
+            <span class="material-symbols-outlined text-primary" aria-hidden="true">chevron_right</span>
+          </a>
+          <a href="../conditions-desktop/ConditionsDesktop.html" class="h-full bg-surface-card rounded-card p-gutter-lg border border-outline flex items-center justify-between gap-gutter-sm">
+            <span class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Depression</span>
+            <span class="material-symbols-outlined text-primary" aria-hidden="true">chevron_right</span>
+          </a>
+          <a href="../conditions-desktop/ConditionsDesktop.html" class="h-full bg-surface-card rounded-card p-gutter-lg border border-outline flex items-center justify-between gap-gutter-sm">
+            <span class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Behaviour problems</span>
+            <span class="material-symbols-outlined text-primary" aria-hidden="true">chevron_right</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 Myths 3 Facts + 4-Step OPD -->
+    <section class="max-w-6xl mx-auto w-full px-gutter-xl grid grid-cols-12 gap-gutter-xl items-start">
+      <div class="col-span-5 bg-surface-amber rounded-card p-gutter-xl flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">3 myths, 3 facts</h2>
+        <div class="bg-surface-card rounded-card p-gutter-md flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-alert" data-design-text-token="label-md">Myth: &#34;Bad parenting causes autism.&#34;</span>
+          <span class="text-body-md text-on-surface" data-design-text-token="body-md">Fact: Autism is a natural brain difference—never caused by parenting.</span>
+        </div>
+        <div class="bg-surface-card rounded-card p-gutter-md flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-alert" data-design-text-token="label-md">Myth: &#34;Children outgrow it, wait.&#34;</span>
+          <span class="text-body-md text-on-surface" data-design-text-token="body-md">Fact: Early support helps children catch up much faster.</span>
+        </div>
+        <div class="bg-surface-card rounded-card p-gutter-md flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-alert" data-design-text-token="label-md">Myth: &#34;Psychiatry means lifelong pills.&#34;</span>
+          <span class="text-body-md text-on-surface" data-design-text-token="body-md">Fact: Most children start with play, talking, and parent guidance.</span>
+        </div>
+        <a href="../myths-facts-mobile/MythsAndFacts.html" class="inline-flex items-center justify-center gap-gutter-sm min-h-tap-min px-gutter-lg py-gutter-sm rounded-full bg-deep-navy text-on-deep-navy font-label text-label-lg">
+          <span data-design-text-token="label-lg">Explore Myths &amp; Facts</span>
+        </a>
+      </div>
+
+      <div class="col-span-7 flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">What happens at the Child OPD</h2>
+        <div class="rounded-card overflow-hidden bg-surface-card border border-outline">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAtC2gkYjZX_fO_G-BaFr_bsIdxRqTuYvv6Yk23wOaq79Rb_4KnAuUSBj2nayfQrqKJlzpHUJpnFGNqmmSpn41w7WaNzB1D47nP-_930PcQUQmL-2MTaajApqAhxpyG6d6TKEfjWeNxy_c5KupQb5PAsyLHktAqQ3QpdoDAJz7DWs6cc7vFwN6keQNHbjI3S8iKEpauFTwU7Yl7yjoW9XI2IK50M5F_hlsJrIcqY9h5JWrqaaYEsI1BAr0S" alt="Friendly Indian doctor talking calmly with a parent and a child drawing with crayons" class="w-full h-56 object-cover" data-stitch-original-src="dbde136a88c06a5f===../../images/opd_friendly_talk.jpg">
+        </div>
+        <div class="grid grid-cols-2 gap-gutter-md">
+          <div class="bg-surface-card rounded-card p-gutter-md border border-outline flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-lg text-primary" data-design-text-token="title-lg">1. Visit</h3>
+            <p class="text-body-md text-on-surface-muted" data-design-text-token="body-md">Wait in a warm, child-friendly space.</p>
+          </div>
+          <div class="bg-surface-card rounded-card p-gutter-md border border-outline flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-lg text-primary" data-design-text-token="title-lg">2. Talk</h3>
+            <p class="text-body-md text-on-surface-muted" data-design-text-token="body-md">Share your concerns privately without judgement.</p>
+          </div>
+          <div class="bg-surface-card rounded-card p-gutter-md border border-outline flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-lg text-primary" data-design-text-token="title-lg">3. Assessment</h3>
+            <p class="text-body-md text-on-surface-muted" data-design-text-token="body-md">Gentle play and conversation with your child.</p>
+          </div>
+          <div class="bg-surface-card rounded-card p-gutter-md border border-outline flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-lg text-primary" data-design-text-token="title-lg">4. Plan</h3>
+            <p class="text-body-md text-on-surface-muted" data-design-text-token="body-md">Clear steps for home, therapy, or school.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Calm Closing CTA -->
+    <section class="max-w-6xl mx-auto w-full px-gutter-xl">
+      <div class="bg-surface-teal rounded-card p-gutter-xl flex items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">You are not alone, and it is never too early to ask.</h2>
+          <p class="text-body-md text-on-surface" data-design-text-token="body-md">Try our 2-minute gentle check-in to see what might help your child next.</p>
+        </div>
+        <a href="../check-in-tool-mobile/CheckInTool.html" class="inline-flex items-center justify-center gap-gutter-sm min-h-tap-min px-gutter-xl py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-lg shrink-0">
+          <span data-design-text-token="label-lg">Start Gentle Check-in</span>
+          <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-deep-navy text-on-deep-navy px-gutter-xl py-section-sm">
+    <div class="max-w-6xl mx-auto grid grid-cols-12 gap-gutter-lg items-center">
+      <div class="col-span-6 flex flex-col gap-gutter-xs">
+        <h2 class="font-headline text-title-lg" data-design-text-token="title-lg">[Department Name], Child Psychiatry</h2>
+        <p class="text-body-md" data-design-text-token="body-md">[Hospital Address Placeholder] • [OPD Timings Placeholder] • [Phone Placeholder]</p>
+        <p class="text-body-md" data-design-text-token="body-md">This site is for awareness and does not replace assessment by a doctor.</p>
+      </div>
+      <div class="col-span-6 flex justify-end gap-gutter-xs">
+        <button type="button" class="min-h-tap-min px-gutter-md rounded-full bg-surface text-on-surface font-label text-label-md" data-design-text-token="label-md">English</button>
+        <button type="button" class="min-h-tap-min px-gutter-md rounded-full bg-primary-soft text-on-primary font-devanagari text-devanagari-md" data-design-text-token="devanagari-md">हिंदी</button>
+        <button type="button" class="min-h-tap-min px-gutter-md rounded-full bg-primary-soft text-on-primary font-gujarati text-gujarati-md" data-design-text-token="gujarati-md">ગુજરાતી</button>
+      </div>
+    </div>
+  </footer>
+
+
+</body></html>

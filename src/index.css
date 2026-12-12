@@ -1,0 +1,150 @@
+@import "tailwindcss";
+
+@theme {
+  /* Refined Minimalist Editorial Institutional Palette */
+  --color-surface: #F7F6F2;
+  --color-on-surface: #152433;
+  --color-on-surface-muted: #4E5D6B;
+  --color-surface-card: #FFFFFF;
+  --color-surface-warm: #EFECE5;
+  --color-surface-teal: #EBF4F1;
+  --color-surface-amber: #F8F3E8;
+  --color-surface-navy: #EEF2F6;
+  --color-surface-coral: #FBF2EF;
+  --color-primary: #0F6E66;
+  --color-on-primary: #FFFFFF;
+  --color-primary-soft: #0B5650;
+  --color-deep-navy: #152433;
+  --color-on-deep-navy: #FFFFFF;
+  --color-accent: #C9821E;
+  --color-on-accent: #2D1E08;
+  --color-alert: #A63A1E;
+  --color-on-alert: #FFFFFF;
+  --color-outline: #D8D3C8;
+  --color-outline-strong: #BFC5C2;
+  --color-outline-teal: #A4CCC2;
+  --color-outline-alert: #E4BDB2;
+  --color-masthead: #0D4A45;
+  --color-masthead-border: #1C625C;
+  --color-masthead-muted: #D5ECE7;
+
+  --shadow-tile: 0 1px 2px rgba(21, 36, 51, 0.04);
+  --shadow-tile-hover: 0 10px 24px -10px rgba(21, 36, 51, 0.12);
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-card: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section-sm: 48px;
+  --spacing-section-lg: 80px;
+  --spacing-page-margin: 20px;
+  --spacing-tap-min: 44px;
+
+  --font-display: "Fraunces", Georgia, serif;
+  --font-headline: "Fraunces", Georgia, serif;
+  --font-title: "Plus Jakarta Sans", sans-serif;
+  --font-body: "Plus Jakarta Sans", sans-serif;
+  --font-label: "Plus Jakarta Sans", sans-serif;
+  --font-devanagari: "Noto Sans Devanagari", sans-serif;
+  --font-gujarati: "Noto Sans Gujarati", sans-serif;
+}
+
+@layer utilities {
+  .text-display-lg {
+    font-size: clamp(2.25rem, 3.6vw, 3.25rem);
+    line-height: 1.14;
+    letter-spacing: -0.02em;
+    font-weight: 500;
+  }
+  .text-display-lg-mobile {
+    font-size: 2rem;
+    line-height: 1.18;
+    letter-spacing: -0.015em;
+    font-weight: 500;
+  }
+  .text-headline-lg {
+    font-size: clamp(1.75rem, 2.4vw, 2.25rem);
+    line-height: 1.22;
+    letter-spacing: -0.015em;
+    font-weight: 500;
+  }
+  .text-headline-lg-mobile {
+    font-size: 1.625rem;
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+    font-weight: 500;
+  }
+  .text-headline-md {
+    font-size: 1.375rem;
+    line-height: 1.32;
+    letter-spacing: -0.01em;
+    font-weight: 500;
+  }
+  .text-title-lg {
+    font-size: 1.125rem;
+    line-height: 1.4;
+    letter-spacing: -0.005em;
+    font-weight: 600;
+  }
+  .text-body-lg {
+    font-size: 1.0625rem;
+    line-height: 1.7;
+    font-weight: 400;
+  }
+  .text-body-md {
+    font-size: 0.96875rem;
+    line-height: 1.68;
+    font-weight: 400;
+  }
+  .text-label-lg {
+    font-size: 0.9375rem;
+    line-height: 1.4;
+    font-weight: 600;
+  }
+  .text-label-md {
+    font-size: 0.875rem;
+    line-height: 1.4;
+    font-weight: 600;
+  }
+  .text-devanagari-md {
+    font-size: 0.9375rem;
+    line-height: 1.6;
+    font-weight: 500;
+  }
+  .text-gujarati-md {
+    font-size: 0.9375rem;
+    line-height: 1.6;
+    font-weight: 500;
+  }
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-size: 20px;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

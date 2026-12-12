@@ -1,0 +1,248 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Know the Signs (Desktop) — [Department Name], Child Psychiatry</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6282d4e9d0acb456===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#FFF9F0',
+        'on-surface': '#17324D',
+        'on-surface-muted': '#3E4947',
+        'surface-card': '#FFFFFF',
+        'surface-warm': '#F6F0E7',
+        'surface-teal': '#E8F3F0',
+        'surface-amber': '#FFEEDC',
+        'surface-navy': '#E9F1FF',
+        'surface-coral': '#FFEDE8',
+        'primary': '#0F766E',
+        'on-primary': '#FFFFFF',
+        'primary-soft': '#00504A',
+        'deep-navy': '#17324D',
+        'on-deep-navy': '#FFFFFF',
+        'accent': '#F4A300',
+        'on-accent': '#291800',
+        'alert': '#B83A0E',
+        'on-alert': '#FFFFFF',
+        'outline': '#CBC6BD',
+        'outline-teal': '#80D5CB',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'md': '12px',
+        'card': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '40px',
+        'section-lg': '64px',
+        'page-margin': '20px',
+        'tap-min': '48px',
+      },
+      fontFamily: {
+        'display': ['"Nunito"', 'sans-serif'],
+        'headline': ['"Nunito"', 'sans-serif'],
+        'title': ['"Nunito"', 'sans-serif'],
+        'body': ['"Nunito"', 'sans-serif'],
+        'label': ['"Nunito"', 'sans-serif'],
+        'devanagari': ['"Noto Sans Devanagari"', 'sans-serif'],
+        'gujarati': ['"Noto Sans Gujarati"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '800' }],
+        'headline-md': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['20px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['18px', { lineHeight: '29px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'devanagari-md': ['18px', { lineHeight: '29px', letterSpacing: '0px', fontWeight: '500' }],
+        'gujarati-md': ['18px', { lineHeight: '29px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-flip': '300ms',
+        'panel-reveal': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-flip': '0ms',
+        'panel-reveal': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-flip': 'cubic-bezier(0.2, 0, 0, 1)',
+        'panel-reveal': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&amp;family=Noto+Sans+Devanagari:wght@400;600;700&amp;family=Noto+Sans+Gujarati:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen flex flex-col">
+
+  <!-- Sticky Top Bar -->
+  <header class="sticky top-0 z-40 bg-surface border-b border-outline">
+    <div class="max-w-6xl mx-auto px-gutter-xl py-gutter-sm flex items-center justify-between gap-gutter-md">
+      <a href="../home-desktop/HomeDesktop.html" class="flex items-center gap-gutter-sm min-h-tap-min shrink-0">
+        <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-teal text-primary shrink-0" aria-hidden="true"><span class="material-symbols-outlined">spa</span></span>
+        <span class="font-headline text-label-md text-on-surface" data-design-text-token="label-md">[Department Name], Child Psychiatry</span>
+      </a>
+      <nav aria-label="Main navigation" class="flex items-center gap-gutter-xs flex-wrap">
+        <a href="../home-desktop/HomeDesktop.html" class="min-h-tap-min px-gutter-sm rounded-full text-on-surface hover:bg-surface-teal font-label text-label-md inline-flex items-center" data-design-text-token="label-md">Home</a>
+        <a href="../know-the-signs-desktop/KnowTheSignsDesktop.html" class="min-h-tap-min px-gutter-md rounded-full bg-primary text-on-primary font-label text-label-md inline-flex items-center" data-design-text-token="label-md">Know the Signs</a>
+        <a href="../conditions-desktop/ConditionsDesktop.html" class="min-h-tap-min px-gutter-sm rounded-full text-on-surface hover:bg-surface-teal font-label text-label-md inline-flex items-center" data-design-text-token="label-md">Conditions</a>
+        <a href="../myths-facts-mobile/MythsAndFacts.html" class="min-h-tap-min px-gutter-sm rounded-full text-on-surface hover:bg-surface-teal font-label text-label-md inline-flex items-center" data-design-text-token="label-md">Myths &amp; Facts</a>
+        <a href="../for-parents-mobile/ForParents.html" class="min-h-tap-min px-gutter-sm rounded-full text-on-surface hover:bg-surface-teal font-label text-label-md inline-flex items-center" data-design-text-token="label-md">For Parents</a>
+        <a href="../for-teachers-mobile/ForTeachers.html" class="min-h-tap-min px-gutter-sm rounded-full text-on-surface hover:bg-surface-teal font-label text-label-md inline-flex items-center" data-design-text-token="label-md">For Teachers</a>
+        <a href="../check-in-tool-mobile/CheckInTool.html" class="min-h-tap-min px-gutter-sm rounded-full text-on-surface hover:bg-surface-teal font-label text-label-md inline-flex items-center" data-design-text-token="label-md">Check-in Tool</a>
+        <a href="../find-help-desktop/FindHelpDesktop.html" class="min-h-tap-min px-gutter-sm rounded-full text-on-surface hover:bg-surface-teal font-label text-label-md inline-flex items-center" data-design-text-token="label-md">Find Help</a>
+      </nav>
+      <div class="flex items-center gap-gutter-xs shrink-0">
+        <button type="button" class="min-h-tap-min px-gutter-sm rounded-full bg-deep-navy text-on-deep-navy font-label text-label-md" data-design-text-token="label-md">EN</button>
+        <button type="button" class="min-h-tap-min px-gutter-sm rounded-full bg-surface-warm text-on-surface font-devanagari text-devanagari-md" data-design-text-token="devanagari-md">हिं</button>
+        <button type="button" class="min-h-tap-min px-gutter-sm rounded-full bg-surface-warm text-on-surface font-gujarati text-gujarati-md" data-design-text-token="gujarati-md">ગુ</button>
+      </div>
+    </div>
+    <div class="bg-surface-coral border-t border-outline px-gutter-xl py-gutter-xs">
+      <div class="max-w-6xl mx-auto flex items-center justify-between gap-gutter-md">
+        <span class="font-label text-label-md text-alert" data-design-text-token="label-md">Need help now? Free &amp; confidential 24x7 support:</span>
+        <div class="flex items-center gap-gutter-sm">
+          <a href="tel:14416" class="inline-flex items-center gap-gutter-xs min-h-tap-min px-gutter-md rounded-full bg-alert text-on-alert font-label text-label-md"><span class="material-symbols-outlined" aria-hidden="true">call</span><span data-design-text-token="label-md">Tele-MANAS 14416 (24x7)</span></a>
+          <a href="tel:1098" class="inline-flex items-center gap-gutter-xs min-h-tap-min px-gutter-md rounded-full bg-surface-card text-on-surface border border-alert font-label text-label-md"><span class="material-symbols-outlined text-alert" aria-hidden="true">call</span><span data-design-text-token="label-md">Childline 1098</span></a>
+          <a href="tel:112" class="inline-flex items-center gap-gutter-xs min-h-tap-min px-gutter-md rounded-full bg-surface-card text-on-surface border border-alert font-label text-label-md"><span class="material-symbols-outlined text-alert" aria-hidden="true">emergency</span><span data-design-text-token="label-md">Emergency 112</span></a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-6xl mx-auto w-full px-gutter-xl py-section-sm flex flex-col gap-section-sm">
+    <section class="flex flex-col gap-gutter-xs">
+      <h1 class="font-display text-display-lg text-on-surface" data-design-text-token="display-lg">Know the Signs</h1>
+      <p class="text-body-lg text-on-surface-muted max-w-prose" data-design-text-token="body-lg">
+        Select an age group to see plain-language early signs and gentle guidance on when to see a doctor.
+      </p>
+    </section>
+
+    <section class="grid grid-cols-2 gap-gutter-lg items-stretch">
+      <!-- 0-3 -->
+      <article class="h-full bg-surface-card rounded-card p-gutter-xl border border-outline flex flex-col justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Toddlers (0–3 years)</h2>
+          <ul class="flex flex-col gap-gutter-xs list-disc pl-gutter-lg text-body-md text-on-surface">
+            <li data-design-text-token="body-md">No big smiles by 6 months.</li>
+            <li data-design-text-token="body-md">No response to name by 12 months.</li>
+            <li data-design-text-token="body-md">No pointing or gestures by 12–14 months.</li>
+            <li data-design-text-token="body-md">No single words by 16 months.</li>
+            <li data-design-text-token="body-md">No two-word phrases by 24 months.</li>
+            <li data-design-text-token="body-md">Any loss of speech or skills at any age.</li>
+          </ul>
+        </div>
+        <div class="bg-surface-coral rounded-card p-gutter-md border border-alert">
+          <p class="font-label text-label-md text-alert mb-gutter-xs" data-design-text-token="label-md">When to see a doctor</p>
+          <p class="text-body-md text-on-surface" data-design-text-token="body-md">Visit our Child OPD soon if you notice these autism early signs—early play and speech support helps greatly.</p>
+        </div>
+      </article>
+
+      <!-- 3-6 -->
+      <article class="h-full bg-surface-card rounded-card p-gutter-xl border border-outline flex flex-col justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Preschool (3–6 years)</h2>
+          <ul class="flex flex-col gap-gutter-xs list-disc pl-gutter-lg text-body-md text-on-surface">
+            <li data-design-text-token="body-md">Speech is very unclear or hard to follow.</li>
+            <li data-design-text-token="body-md">Avoids playing with other children.</li>
+            <li data-design-text-token="body-md">Very frequent, intense daily tantrums.</li>
+            <li data-design-text-token="body-md">Cannot sit still even for a favourite story.</li>
+            <li data-design-text-token="body-md">Strong fears stopping preschool or sleep.</li>
+          </ul>
+        </div>
+        <div class="bg-surface-coral rounded-card p-gutter-md border border-alert">
+          <p class="font-label text-label-md text-alert mb-gutter-xs" data-design-text-token="label-md">When to see a doctor</p>
+          <p class="text-body-md text-on-surface" data-design-text-token="body-md">Book a visit if tantrums, restlessness, or speech struggles make daily family life very hard for weeks.</p>
+        </div>
+      </article>
+
+      <!-- 6-12 -->
+      <article class="h-full bg-surface-card rounded-card p-gutter-xl border border-outline flex flex-col justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">School Age (6–12 years)</h2>
+          <ul class="flex flex-col gap-gutter-xs list-disc pl-gutter-lg text-body-md text-on-surface">
+            <li data-design-text-token="body-md">Bright in talk, yet struggles deeply with reading or maths.</li>
+            <li data-design-text-token="body-md">Forgets instructions or cannot finish homework.</li>
+            <li data-design-text-token="body-md">Frequent tummy aches on school mornings.</li>
+            <li data-design-text-token="body-md">Repeated anger outbursts at home or school.</li>
+            <li data-design-text-token="body-md">Says &#34;I am stupid&#34; or &#34;Nobody likes me.&#34;</li>
+          </ul>
+        </div>
+        <div class="bg-surface-coral rounded-card p-gutter-md border border-alert">
+          <p class="font-label text-label-md text-alert mb-gutter-xs" data-design-text-token="label-md">When to see a doctor</p>
+          <p class="text-body-md text-on-surface" data-design-text-token="body-md">If schoolwork, friendships, or confidence is dropping, an assessment can uncover learning needs or anxiety early.</p>
+        </div>
+      </article>
+
+      <!-- 12-18 -->
+      <article class="h-full bg-surface-card rounded-card p-gutter-xl border border-outline flex flex-col justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Teens (12–18 years)</h2>
+          <ul class="flex flex-col gap-gutter-xs list-disc pl-gutter-lg text-body-md text-on-surface">
+            <li data-design-text-token="body-md">Pulling away from family, friends, or hobbies.</li>
+            <li data-design-text-token="body-md">Big changes in sleep or appetite.</li>
+            <li data-design-text-token="body-md">Lasting sadness or irritability for over 2 weeks.</li>
+            <li data-design-text-token="body-md">Extreme fear of exams or social situations.</li>
+            <li data-design-text-token="body-md">Talking about feeling worthless or self-harm.</li>
+          </ul>
+        </div>
+        <div class="bg-surface-coral rounded-card p-gutter-md border border-alert">
+          <p class="font-label text-label-md text-alert mb-gutter-xs" data-design-text-token="label-md">When to see a doctor</p>
+          <p class="text-body-md text-on-surface" data-design-text-token="body-md">For self-harm talk, call Tele-MANAS 14416 right away. For lasting mood changes, book a calm visit this week.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="bg-surface-teal rounded-card p-gutter-xl flex items-center justify-between gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs">
+        <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Noticing early signs is a strength, not a failure.</h2>
+        <p class="text-body-md text-on-surface" data-design-text-token="body-md">Try our gentle 2-minute check-in to see if speaking with a specialist could help.</p>
+      </div>
+      <a href="../check-in-tool-mobile/CheckInTool.html" class="inline-flex items-center justify-center gap-gutter-sm min-h-tap-min px-gutter-xl py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-lg shrink-0">
+        <span data-design-text-token="label-lg">Try the Check-in Tool</span>
+        <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+      </a>
+    </section>
+  </main>
+
+  <footer class="bg-deep-navy text-on-deep-navy px-gutter-xl py-section-sm">
+    <div class="max-w-6xl mx-auto flex items-center justify-between gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs">
+        <p class="font-title text-title-lg" data-design-text-token="title-lg">[Department Name], Child Psychiatry</p>
+        <p class="text-body-md" data-design-text-token="body-md">[Hospital Address Placeholder] • [OPD Timings Placeholder] • [Phone Placeholder]</p>
+      </div>
+      <p class="text-body-md" data-design-text-token="body-md">This site is for awareness and does not replace assessment by a doctor.</p>
+    </div>
+  </footer>
+
+
+</body></html>

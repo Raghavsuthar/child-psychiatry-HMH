@@ -1,0 +1,6 @@
+{
+  "name": "Child Psychiatry Family Guide",
+  "description": "Plain-language child and adolescent mental health awareness portal with early signs by age, condition guides, myth-fact cards, parent and teacher toolkits, a gentle check-in tool, and OPD helpline information.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
