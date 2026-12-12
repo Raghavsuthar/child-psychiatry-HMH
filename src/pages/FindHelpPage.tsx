@@ -1,4 +1,5 @@
 import { HospitalLocationMap } from '../components/HospitalLocationMap';
+import { OpdQrCard } from '../components/OpdQrCard';
 import { ResilientImage } from '../components/ResilientImage';
 import { CONTENT, IMAGES } from '../data/translations';
 import { Language, PageId } from '../types';
@@ -100,8 +101,16 @@ export function FindHelpPage({ language, onNavigate }: FindHelpPageProps) {
         </div>
       </section>
 
+      {/* OPD Desk QR Code Poster */}
+      <section
+        id="opd-qr-code"
+        className="pt-10 border-t border-outline"
+      >
+        <OpdQrCard language={language} />
+      </section>
+
       {/* Common Questions (Joined Hairline Accordion) + 24x7 Helplines */}
-      <section className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <section className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start pt-10 border-t border-outline">
         <div className="lg:col-span-7 flex flex-col gap-4">
           <h2 className="font-headline text-headline-md text-on-surface">
             {t.faqTitle}

@@ -1,6 +1,13 @@
 import { ReactNode, useState } from 'react';
 import { CONTENT } from '../data/translations';
 import { Language, PageId } from '../types';
+import { OpdQrModal } from './OpdQrModal';
+
+const QR_BUTTON_LABEL: Record<Language, string> = {
+  en: 'OPD QR Code',
+  hi: 'ओपीडी QR कोड',
+  gu: 'OPD QR કોડ',
+};
 
 interface LayoutProps {
   currentPage: PageId;
@@ -29,6 +36,7 @@ export function Layout({
   children,
 }: LayoutProps) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [qrModalOpen, setQrModalOpen] = useState(false);
   const t = CONTENT[language];
 
   const langFontClass =
@@ -106,25 +114,41 @@ export function Layout({
             </span>
           </button>
 
-          <button
-            type="button"
-            onClick={() => handleNavClick('find-help')}
-            className="self-start md:self-center inline-flex items-center gap-2 min-h-tap-min px-4 py-2 rounded-md bg-white/10 border border-white/25 text-white text-[14px] font-semibold hover:bg-white/20 transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white cursor-pointer whitespace-nowrap shrink-0"
-          >
-            <span
-              className="material-symbols-outlined text-[18px] text-masthead-muted"
-              aria-hidden="true"
+          <div className="self-start md:self-center flex flex-wrap items-center gap-2.5 shrink-0">
+            <button
+              type="button"
+              onClick={() => setQrModalOpen(true)}
+              className="inline-flex items-center gap-2 min-h-tap-min px-4 py-2 rounded-md bg-white text-masthead text-[14px] font-semibold hover:bg-masthead-muted transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white cursor-pointer whitespace-nowrap shrink-0"
             >
-              location_on
-            </span>
-            <span>{t.nav['find-help']}</span>
-            <span
-              className="material-symbols-outlined text-[16px]"
-              aria-hidden="true"
+              <span
+                className="material-symbols-outlined text-[18px]"
+                aria-hidden="true"
+              >
+                qr_code_2
+              </span>
+              <span>{QR_BUTTON_LABEL[language]}</span>
+            </button>
+
+            <button
+              type="button"
+              onClick={() => handleNavClick('find-help')}
+              className="inline-flex items-center gap-2 min-h-tap-min px-4 py-2 rounded-md bg-white/10 border border-white/25 text-white text-[14px] font-semibold hover:bg-white/20 transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white cursor-pointer whitespace-nowrap shrink-0"
             >
-              arrow_forward
-            </span>
-          </button>
+              <span
+                className="material-symbols-outlined text-[18px] text-masthead-muted"
+                aria-hidden="true"
+              >
+                location_on
+              </span>
+              <span>{t.nav['find-help']}</span>
+              <span
+                className="material-symbols-outlined text-[16px]"
+                aria-hidden="true"
+              >
+                arrow_forward
+              </span>
+            </button>
+          </div>
         </div>
       </div>
 
@@ -309,40 +333,61 @@ export function Layout({
               {t.footer.disclaimer}
             </p>
           </div>
-          <div
-            className="lg:col-span-5 flex flex-wrap lg:justify-end gap-2"
-            role="group"
-            aria-label="Footer language switcher"
-          >
-            {(['en', 'hi', 'gu'] as Language[]).map((code) => {
-              const active = language === code;
-              const label =
-                code === 'en' ? 'English' : code === 'hi' ? 'हिंदी' : 'ગુજરાતી';
-              const fontCls =
-                code === 'hi'
-                  ? 'font-devanagari'
-                  : code === 'gu'
-                  ? 'font-gujarati'
-                  : 'font-label';
-              return (
-                <button
-                  key={code}
-                  type="button"
-                  onClick={() => onLanguageChange(code)}
-                  aria-pressed={active}
-                  className={`min-h-tap-min px-4 rounded-md text-sm transition-colors duration-150 cursor-pointer ${fontCls} ${
-                    active
-                      ? 'bg-surface text-on-surface font-semibold'
-                      : 'border border-white/20 text-white/85 hover:bg-white/10'
-                  }`}
-                >
-                  {label}
-                </button>
-              );
-            })}
+          <div className="lg:col-span-5 flex flex-col lg:items-end gap-4">
+            <div
+              className="flex flex-wrap lg:justify-end gap-2"
+              role="group"
+              aria-label="Footer language switcher"
+            >
+              {(['en', 'hi', 'gu'] as Language[]).map((code) => {
+                const active = language === code;
+                const label =
+                  code === 'en' ? 'English' : code === 'hi' ? 'हिंदी' : 'ગુજરાતી';
+                const fontCls =
+                  code === 'hi'
+                    ? 'font-devanagari'
+                    : code === 'gu'
+                    ? 'font-gujarati'
+                    : 'font-label';
+                return (
+                  <button
+                    key={code}
+                    type="button"
+                    onClick={() => onLanguageChange(code)}
+                    aria-pressed={active}
+                    className={`min-h-tap-min px-4 rounded-md text-sm transition-colors duration-150 cursor-pointer ${fontCls} ${
+                      active
+                        ? 'bg-surface text-on-surface font-semibold'
+                        : 'border border-white/20 text-white/85 hover:bg-white/10'
+                    }`}
+                  >
+                    {label}
+                  </button>
+                );
+              })}
+            </div>
+            <button
+              type="button"
+              onClick={() => setQrModalOpen(true)}
+              className="self-start lg:self-end inline-flex items-center gap-2 min-h-tap-min px-4 rounded-md border border-white/25 text-white text-sm font-medium hover:bg-white/10 transition-colors duration-150 cursor-pointer"
+            >
+              <span
+                className="material-symbols-outlined text-[18px] text-masthead-muted"
+                aria-hidden="true"
+              >
+                qr_code_2
+              </span>
+              <span>{QR_BUTTON_LABEL[language]}</span>
+            </button>
           </div>
         </div>
       </footer>
+
+      <OpdQrModal
+        isOpen={qrModalOpen}
+        language={language}
+        onClose={() => setQrModalOpen(false)}
+      />
     </div>
   );
 }
