@@ -4,7 +4,7 @@ import { CONTENT } from '../data/translations';
 import { Language } from '../types';
 
 const SHARED_APP_URL =
-  'https://ais-pre-owsgupwykaqzdg64zmalrv-436334250474.asia-southeast1.run.app';
+  'https://raghavsuthar.github.io/child-psychiatry-HMH/';
 
 export function getDefaultWebsiteUrl(): string {
   if (typeof window === 'undefined') {

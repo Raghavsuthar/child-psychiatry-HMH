@@ -36,12 +36,12 @@ export interface ParentDisorderSectionLabels {
 }
 
 export const PARENT_DISORDER_IMAGES: Record<ConditionId, string> = {
-  autism: '/src/assets/images/parent_guide_autism_1797058569472.jpg',
-  adhd: '/src/assets/images/parent_guide_adhd_1797058570873.jpg',
-  learning: '/src/assets/images/parent_guide_learning_1797058571784.jpg',
-  anxiety: '/src/assets/images/parent_guide_anxiety_1797058573947.jpg',
-  depression: '/src/assets/images/parent_guide_depression_1797058576590.jpg',
-  behaviour: '/src/assets/images/parent_guide_behaviour_1797058573121.jpg',
+  autism: `${import.meta.env.BASE_URL}src/assets/images/parent_guide_autism_1797058569472.jpg`,
+  adhd: `${import.meta.env.BASE_URL}src/assets/images/parent_guide_adhd_1797058570873.jpg`,
+  learning: `${import.meta.env.BASE_URL}src/assets/images/parent_guide_learning_1797058571784.jpg`,
+  anxiety: `${import.meta.env.BASE_URL}src/assets/images/parent_guide_anxiety_1797058573947.jpg`,
+  depression: `${import.meta.env.BASE_URL}src/assets/images/parent_guide_depression_1797058576590.jpg`,
+  behaviour: `${import.meta.env.BASE_URL}src/assets/images/parent_guide_behaviour_1797058573121.jpg`,
 };
 
 export const PARENT_DISORDER_LABELS: Record<Language, ParentDisorderSectionLabels> = {

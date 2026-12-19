@@ -1,11 +1,11 @@
 import { AgeBandId, ConditionId, Language, PageId } from '../types';
 
 export const IMAGES = {
-  heroFamily: '/src/assets/images/hero_child_psychiatry_1797056412559.jpg',
-  opdTalk: '/src/assets/images/opd_play_assessment_1797056411560.jpg',
-  playTherapy: '/src/assets/images/child_play_therapy_1797056415287.jpg',
-  parentsHome: '/src/assets/images/family_calm_routine_1797056413544.jpg',
-  teachersCare: '/src/assets/images/teacher_student_support_1797056413563.jpg',
+  heroFamily: `${import.meta.env.BASE_URL}src/assets/images/hero_child_psychiatry_1797056412559.jpg`,
+  opdTalk: `${import.meta.env.BASE_URL}src/assets/images/opd_play_assessment_1797056411560.jpg`,
+  playTherapy: `${import.meta.env.BASE_URL}src/assets/images/child_play_therapy_1797056415287.jpg`,
+  parentsHome: `${import.meta.env.BASE_URL}src/assets/images/family_calm_routine_1797056413544.jpg`,
+  teachersCare: `${import.meta.env.BASE_URL}src/assets/images/teacher_student_support_1797056413563.jpg`,
 };
 
 export interface ConditionGuide {
